@@ -1,4 +1,4 @@
-#Components research CoralBot
+# Components research CoralBot
 ## Battery management system (BMS)
 ### Constraints
 **Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
