@@ -1,16 +1,18 @@
-Components research CoralBot
-Battery management system (BMS)
-Input: LiPO 10Ah-25C 14.8V 4S 148Wh
-Need: 
+#Components research CoralBot
+## Battery management system (BMS)
+### Constraints
+**Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
+**Need**: 
 •	charge & discharge management system (BMS)
 •	battery status display
 For fulfilling these two functions, we could’ve chosen a fully integrated BMS. Though practical and maker & user-friendly, are under backlash for their poor reliability, short lifetime, and high price. We will thus use two separate components, working together for a hassle-free drone battery.
-BMS: need for a system of battery charge & discharge management, to ensure long lifetime. It needs to be adapted to the number of battery cells (4S), as well as to the charging voltage (16.8V), and the current (10A). Finding the precise model is the biggest struggle.
+### Components
+**BMS**: need for a system of battery charge & discharge management, to ensure long lifetime. It needs to be adapted to the number of battery cells (4S), as well as to the charging voltage (16.8V), and the current (10A). Finding the precise model is the biggest struggle.
 -	BMS 10 cells, Min order : 1, 10$ on Alibaba
 -	BMS 4 cells, Min order : 5, 8.50$ on Alibaba. Looks like good quality, would recommend.
-Display: need to display the battery status & charge, and same reqs as for the BMS : has to be adapted to battery type, voltage & current.
+**Display**: need to display the battery status & charge, and same reqs as for the BMS : has to be adapted to battery type, voltage & current.
 -	LCD screen pre-programmed for various modes. 3$ on Alibaba
-Sensors
+## Sensors
 Input: 5V sensors, waterproof/compatible
 Needs: Temperature , pH, salinity, oxygen, luminosity, sonar
 Once again, it is not necessarily relevant to choose an integrated solution. Indeed, the price is quite high (up to 5,000 USD), with however a great maker & user friendly product. We thus opted for separate sensors, allowing us for more flexibility, and a lower cost.
