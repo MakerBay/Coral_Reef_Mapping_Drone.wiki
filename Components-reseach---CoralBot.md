@@ -18,16 +18,20 @@ For fulfilling these two functions, we could’ve chosen a fully integrated BMS.
 
 ## Environmental Sensors
 ### Constraints
-**Input**: 5V sensors, waterproof/compatible
+**Input** 
+5V sensors, waterproof/compatible
 
-**Needs**: Temperature , pH, salinity, oxygen, luminosity, sonar
+**Needs** 
+Temperature , pH, salinity, oxygen, luminosity, sonar
 
 Once again, it is not necessarily relevant to choose an integrated solution. Indeed, the price is quite high (up to 5,000 USD), with however a great maker & user friendly product. We thus opted for separate sensors, allowing us for more flexibility, and a lower cost.
 ### Components
-**Temperature**: the sensor needs to be waterproof if we want precise and accurate results. Otherwise, an in-drone sensor could’ve been chosen, taking away the waterproofness constraint, however it can only measure an averaged temperature (thus less precise), and can be fooled by internal heat dissipation (thus less accurate).
+**Temperature** 
+The sensor needs to be waterproof if we want precise and accurate results. Otherwise, an in-drone sensor could’ve been chosen, taking away the waterproofness constraint, however it can only measure an averaged temperature (thus less precise), and can be fooled by internal heat dissipation (thus less accurate).
 -	Stainless steel waterproof temperature probe 5V, [1$ on Alibaba](https://www.alibaba.com/product-detail/DS18B20-digital-temperature-sensor-probe-water_62455632050.html)
 
-**pH**: the sensor is waterproof by definition, as it measures liquids. However, there are three strong constraints: maintenance, sensor calibration, and operation conditions. 
+**pH** 
+The sensor is waterproof by definition, as it measures liquids. However, there are three strong constraints: maintenance, sensor calibration, and operation conditions. 
 -	Maintenance: the sensor should always be in a saline solution, in order to protect its ultra-sensitive electrodes. It means that the design of the drone should allow for inserting a small plastic container around the sensor, when not in operation.
 -	Operation conditions: pH sensors are very sensitive to contaminants. It should thus be protected by a filter, in order to avoid biofouling and physical damage. This is opposing to the ‘easy access’ constraint.
 -	Sensor calibration: pH sensors need to be calibrated before each use, to ensure accurate measurement. We thus need again an easy access to the probe. Also, in involves having buffer solutions, and waiting for a few minutes for the drone to be calibrated.
@@ -40,14 +44,18 @@ Products:
 -	 SeaFET Ocean pH sensor, [~1,000$](https://www.seabird.com/seafet-v2-ocean-ph-sensor/product?id=54627921732) ? ([Use in research](https://www.sciencedirect.com/science/article/pii/S2211122014000413#f000005))
 -	Arduino pH sensor by Gravity, [30$](https://www.dfrobot.com/product-1782.html)
 
-**Salinity**: The sensor is waterproof by definition, as it measures liquids. 
+**Salinity** 
+The sensor is waterproof by definition, as it measures liquids. 
 
-**Oxygen**: The sensor is waterproof by definition, as it measures liquids. However, the sensors avec very expensive, around 100$.
+**Oxygen**
+The sensor is waterproof by definition, as it measures liquids. However, the sensors avec very expensive, around 100$.
 -	Dissolved oxygen sensor by Gravity, [170$](https://www.dfrobot.com/product-1628.html)
 -	DIY Arduino Kit at [100$](https://www.instructables.com/id/Easy-To-Build-Oxygen-Analyzer-Using-An-Arduino-Com/)
 
-**Luminosity**: The sensor needs to be waterproof.
+**Luminosity** 
+The sensor needs to be waterproof.
 -	Waterproof sensor with control module, [10$ on AliExpress](https://www.aliexpress.com/item/32830570627.html)
 
-**Sonar**: The sensor needs to be waterproof. It must also range up to 20 m, further than this isn’t required as corals mostly thrive in the 0-20 m depth range. No other specific constraints.
+**Sonar** 
+The sensor needs to be waterproof. It must also range up to 20 m, further than this isn’t required as corals mostly thrive in the 0-20 m depth range. No other specific constraints.
 -	Arduino waterproof sonar JSN-SR04T / AJ-SR04M, [4$ on Aliexpress](http://www.aliexpress.com/item/32332773388.html)
