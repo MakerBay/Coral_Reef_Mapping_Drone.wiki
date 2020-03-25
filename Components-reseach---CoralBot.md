@@ -2,7 +2,7 @@
 ### Constraints
 **Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
 
-**Need**:
+**Needs**
  
 •	charge & discharge management system (BMS)
 
@@ -10,7 +10,9 @@
 
 For fulfilling these two functions, we could’ve chosen a fully integrated BMS. Though practical and maker & user-friendly, are under backlash for their poor reliability, short lifetime, and high price. We will thus use two separate components, working together for a hassle-free drone battery.
 ### Components
-**BMS**: need for a system of battery charge & discharge management, to ensure long lifetime. It needs to be adapted to the number of battery cells (4S), as well as to the charging voltage (16.8V), and the current (10A). Finding the precise model is the biggest struggle.
+**BMS** 
+
+Need for a system of battery charge & discharge management, to ensure long lifetime. It needs to be adapted to the number of battery cells (4S), as well as to the charging voltage (16.8V), and the current (10A). Finding the precise model is the biggest struggle.
 -	BMS 10 cells, Min order : 1, [10$ on Alibaba](https://www.alibaba.com/product-detail/factory-price-high-quality-smart-battery_60490446664.html?)
 -	BMS 4 cells, Min order : 5, [8.50$ on Alibaba](https://www.alibaba.com/product-detail/Smart-4S-10A-15A-25A-35A_60804468976.html). Looks like good quality, would recommend.
 **Display**: need to display the battery status & charge, and same reqs as for the BMS : has to be adapted to battery type, voltage & current.
@@ -19,18 +21,22 @@ For fulfilling these two functions, we could’ve chosen a fully integrated BMS.
 ## Environmental Sensors
 ### Constraints
 **Input** 
+
 5V sensors, waterproof/compatible
 
 **Needs** 
+
 Temperature , pH, salinity, oxygen, luminosity, sonar
 
 Once again, it is not necessarily relevant to choose an integrated solution. Indeed, the price is quite high (up to 5,000 USD), with however a great maker & user friendly product. We thus opted for separate sensors, allowing us for more flexibility, and a lower cost.
 ### Components
 **Temperature** 
+
 The sensor needs to be waterproof if we want precise and accurate results. Otherwise, an in-drone sensor could’ve been chosen, taking away the waterproofness constraint, however it can only measure an averaged temperature (thus less precise), and can be fooled by internal heat dissipation (thus less accurate).
 -	Stainless steel waterproof temperature probe 5V, [1$ on Alibaba](https://www.alibaba.com/product-detail/DS18B20-digital-temperature-sensor-probe-water_62455632050.html)
 
 **pH** 
+
 The sensor is waterproof by definition, as it measures liquids. However, there are three strong constraints: maintenance, sensor calibration, and operation conditions. 
 -	Maintenance: the sensor should always be in a saline solution, in order to protect its ultra-sensitive electrodes. It means that the design of the drone should allow for inserting a small plastic container around the sensor, when not in operation.
 -	Operation conditions: pH sensors are very sensitive to contaminants. It should thus be protected by a filter, in order to avoid biofouling and physical damage. This is opposing to the ‘easy access’ constraint.
@@ -48,6 +54,7 @@ Products:
 The sensor is waterproof by definition, as it measures liquids. 
 
 **Oxygen**
+
 The sensor is waterproof by definition, as it measures liquids. However, the sensors avec very expensive, around 100$.
 -	Dissolved oxygen sensor by Gravity, [170$](https://www.dfrobot.com/product-1628.html)
 -	DIY Arduino Kit at [100$](https://www.instructables.com/id/Easy-To-Build-Oxygen-Analyzer-Using-An-Arduino-Com/)
