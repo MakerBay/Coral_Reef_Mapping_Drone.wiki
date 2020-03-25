@@ -1,0 +1,40 @@
+Components research CoralBot
+Battery management system (BMS)
+Input: LiPO 10Ah-25C 14.8V 4S 148Wh
+Need: 
+•	charge & discharge management system (BMS)
+•	battery status display
+For fulfilling these two functions, we could’ve chosen a fully integrated BMS. Though practical and maker & user-friendly, are under backlash for their poor reliability, short lifetime, and high price. We will thus use two separate components, working together for a hassle-free drone battery.
+BMS: need for a system of battery charge & discharge management, to ensure long lifetime. It needs to be adapted to the number of battery cells (4S), as well as to the charging voltage (16.8V), and the current (10A). Finding the precise model is the biggest struggle.
+-	BMS 10 cells, Min order : 1, 10$ on Alibaba
+-	BMS 4 cells, Min order : 5, 8.50$ on Alibaba. Looks like good quality, would recommend.
+Display: need to display the battery status & charge, and same reqs as for the BMS : has to be adapted to battery type, voltage & current.
+-	LCD screen pre-programmed for various modes. 3$ on Alibaba
+Sensors
+Input: 5V sensors, waterproof/compatible
+Needs: Temperature , pH, salinity, oxygen, luminosity, sonar
+Once again, it is not necessarily relevant to choose an integrated solution. Indeed, the price is quite high (up to 5,000 USD), with however a great maker & user friendly product. We thus opted for separate sensors, allowing us for more flexibility, and a lower cost.
+Temperature: the sensor needs to be waterproof if we want precise and accurate results. Otherwise, an in-drone sensor could’ve been chosen, taking away the waterproofness constraint, however it can only measure an averaged temperature (thus less precise), and can be fooled by internal heat dissipation (thus less accurate).
+-	Stainless steel waterproof temperature probe 5V, 1$ on Alibaba
+pH: the sensor is waterproof by definition, as it measures liquids. However, there are three strong constraints: maintenance, sensor calibration, and operation conditions. 
+-	Maintenance: the sensor should always be in a saline solution, in order to protect its ultra-sensitive electrodes. It means that the design of the drone should allow for inserting a small plastic container around the sensor, when not in operation.
+-	Operation conditions: pH sensors are very sensitive to contaminants. It should thus be protected by a filter, in order to avoid biofouling and physical damage. This is opposing to the ‘easy access’ constraint.
+-	Sensor calibration: pH sensors need to be calibrated before each use, to ensure accurate measurement. We thus need again an easy access to the probe. Also, in involves having buffer solutions, and waiting for a few minutes for the drone to be calibrated.
+We have three solutions: 
+•	use a ocean-compatible pH meter (expensive)
+•	hack this ocean-compatible pH meter and create an open-source low-cost one (cheap, but time & labor expensive, + unsure success)
+•	go without a pH-meter.
+Products:
+-	Handheld waterproof pH sensor, 14$ on Alibaba
+-	 SeaFET Ocean pH sensor, ~1,000$ ? (Use in research)
+-	Arduino pH sensor by Gravity, 30$
+Salinity: The sensor is waterproof by definition, as it measures liquids. 
+
+Oxygen: The sensor is waterproof by definition, as it measures liquids. However, the sensors avec very expensive, around 100$.
+-	Dissolved oxygen sensor by Gravity, 170$
+-	DIY Arduino Kit at 100$
+Luminosity: The sensor needs to be waterproof.
+-	Waterproof sensor with control module, 10$ on AliExpress
+
+Sonar: The sensor needs to be waterproof. It must also range up to 20 m, further than this isn’t required as corals mostly thrive in the 0-20 m depth range. No other specific constraints.
+-	Arduino waterproof sonar JSN-SR04T / AJ-SR04M, 4$ on Aliexpress
