@@ -2,6 +2,7 @@
 ## Battery management system (BMS)
 ### Constraints
 **Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
+
 **Need**: 
 •	charge & discharge management system (BMS)
 •	battery status display
