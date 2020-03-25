@@ -2,9 +2,12 @@
 ### Constraints
 **Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
 
-**Need**: 
+**Need**:
+ 
 •	charge & discharge management system (BMS)
+
 •	battery status display
+
 For fulfilling these two functions, we could’ve chosen a fully integrated BMS. Though practical and maker & user-friendly, are under backlash for their poor reliability, short lifetime, and high price. We will thus use two separate components, working together for a hassle-free drone battery.
 ### Components
 **BMS**: need for a system of battery charge & discharge management, to ensure long lifetime. It needs to be adapted to the number of battery cells (4S), as well as to the charging voltage (16.8V), and the current (10A). Finding the precise model is the biggest struggle.
@@ -18,6 +21,7 @@ For fulfilling these two functions, we could’ve chosen a fully integrated BMS.
 **Input**: 5V sensors, waterproof/compatible
 
 **Needs**: Temperature , pH, salinity, oxygen, luminosity, sonar
+
 Once again, it is not necessarily relevant to choose an integrated solution. Indeed, the price is quite high (up to 5,000 USD), with however a great maker & user friendly product. We thus opted for separate sensors, allowing us for more flexibility, and a lower cost.
 ### Components
 **Temperature**: the sensor needs to be waterproof if we want precise and accurate results. Otherwise, an in-drone sensor could’ve been chosen, taking away the waterproofness constraint, however it can only measure an averaged temperature (thus less precise), and can be fooled by internal heat dissipation (thus less accurate).
