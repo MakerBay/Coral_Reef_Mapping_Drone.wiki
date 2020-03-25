@@ -1,4 +1,3 @@
-# Components research CoralBot
 ## Battery management system (BMS)
 ### Constraints
 **Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
@@ -13,7 +12,8 @@ For fulfilling these two functions, we could’ve chosen a fully integrated BMS.
 -	BMS 4 cells, Min order : 5, [8.50$ on Alibaba](https://www.alibaba.com/product-detail/Smart-4S-10A-15A-25A-35A_60804468976.html). Looks like good quality, would recommend.
 **Display**: need to display the battery status & charge, and same reqs as for the BMS : has to be adapted to battery type, voltage & current.
 -	LCD screen pre-programmed for various modes. [3$ on Alibaba](https://www.alibaba.com/product-detail/JS-C33-10-100V-Universal-LCD_62009929021.html)
-## Sensors
+
+## Environmental Sensors
 ### Constraints
 **Input**: 5V sensors, waterproof/compatible
 
