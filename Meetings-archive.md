@@ -22,9 +22,8 @@ Jacques # interdisciplinarity
 - **Target users**: ocean scientist, citizen scientist, coastal community, Marine protected area manager
 
 
- We want to create an easy workflow for non professional to deploy and collect data (
-Dronedeploy concept is perfect: https://www.youtube.com/watch?v=aYIgTmcmRZE
-In practice it crashes baaaaad
+We want to create an easy workflow for non professionals, to deploy and collect data 
+--> ([Dronedeploy concept](https://www.youtube.com/watch?v=aYIgTmcmRZE) is perfect, but in practice it crashes bad)
 
 ### == HARDWARE ==
 ## == Stages of development ==
