@@ -8,4 +8,5 @@ Here is the documentation for the components research:
 
 ## Meetings archives
 Here is the archive of all meetings:
-25.03.2020 - Setting a roadmap: discussion on goals, hardware & software minimal and ideal requirements
+### 25.03.2020 
+Setting a roadmap: discussion on goals, hardware & software minimal and ideal requirements
