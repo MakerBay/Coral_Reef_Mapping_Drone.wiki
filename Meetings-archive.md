@@ -9,7 +9,7 @@ Cesar # maker #a million other things
 Felix # maker 
 Davide # robotics
 Mathew cua # hard core droner 
-MIng THS # teaching
+Ming THS # teaching
 Jacques # interdisciplinarity
 
 ## RoadMap
@@ -36,30 +36,31 @@ We want to create an easy workflow for non professionals, to deploy and collect 
 5. it sees IN REAL TIME (see what I see underwater from the shore / from the deployment boat)
 6. It can be programmed! Ardupilot-controlled boat
 
-Monitoring:
-1. It can collect environmental data (temperature, light, acidity, turbidity, salinity)
-2. It can collect depth-dependent environmental data (temperature, light, acidity, turbidity, salinity)
+**Monitoring**:
+1. It can collect environmental data (temperature , pH, salinity, oxygen, luminosity, sonar, turbidity)
+2. It can collect depth-dependent environmental data (temperature , pH, salinity, oxygen, luminosity, sonar, turbidity)
 3. It can collect samples
 
 ### == Priorities ==
-#Repeatability (come back to the same location)
+#Repeatability (it can come back to the same location)
 
 
 ## == SOFTWARE ==
 
 ### == Stages of development ==
-# Coral health
-Get a lot of pictures of coral snorkelling
-Build a database
-Label the pictures for the AI to be trained
-Train the AI
-Goal 1: recognise a feature VS No feature
-Goal 2: classify rock, sand, coral, fish, ghost net, seaweed
-Goal 3: identify the coral family (from shape & colour)
-Goal 4: identify the coral genus (from shape & colour)
-Goal 5: identify the coral specie (from shape & colour)
-Goal 5: evaluate the coral health (from colour)
-Goal 6: Statistics of coral coverage, growth, health, biodiversity
+**AI for coral health monitoring - AI development **
+- Get a lot of pictures of coral snorkelling
+- Build a database
+- Label the pictures for the AI to be trained
+- Train the AI
+Goals:
+1. Recognise a feature VS No feature
+2. Classify rock, sand, coral, fish, ghost net, seaweed
+3. Identify the coral family (from shape & colour)
+4. Identify the coral genus (from shape & colour)
+5. Identify the coral specie (from shape & colour)
+5. Evaluate the coral health (from colour)
+6. Statistics of coral coverage, growth, health, biodiversity
 
 #2D Map
 Photogrammetry, 2D photo into map tiles
