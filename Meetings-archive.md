@@ -25,8 +25,8 @@ Jacques # interdisciplinarity
 We want to create an easy workflow for non professionals, to deploy and collect data: 
 [Dronedeploy concept](https://www.youtube.com/watch?v=aYIgTmcmRZE) is perfect, but in practice it crashes bad.
 
-### == HARDWARE ==
-## == Stages of development ==
+## == HARDWARE ==
+### == Stages of development ==
 * It floats, it's waterproof
 * It moves! Radio-Controlled boat
 V1
@@ -40,7 +40,7 @@ V1
 -
 * Depth dependent environmental datas (temperature, light, acidity, turbidity, salinity)
 
-## == Priorities ==
+### == Priorities ==
 #Repeatability (come back to the same location)
 
 
