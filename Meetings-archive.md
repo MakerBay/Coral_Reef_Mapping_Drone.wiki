@@ -15,15 +15,11 @@ Jacques # interdisciplinarity
 ## RoadMap
 
 ### Statements: 
-**Goal**: we map coral reefs + collect metadata
-
-**Subject**: we focus on shallow water coral reef <10m depth
-
-**Price**: we want to make it affordable enough <1500 USD
-
-**Usability**: deployable from the beach with an autonomy >90 minutes
-
-**Target users**: ocean scientist, citizen scientist, coastal community, Marine protected area manager
+- **Goal**: we map coral reefs + collect metadata
+- **Subject**: we focus on shallow water coral reef <10m depth
+- **Price**: we want to make it affordable enough <1500 USD
+- **Usability**: deployable from the beach with an autonomy >90 minutes
+- **Target users**: ocean scientist, citizen scientist, coastal community, Marine protected area manager
 
 
  We want to create an easy workflow for non professional to deploy and collect data (
