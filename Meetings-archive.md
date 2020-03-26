@@ -25,20 +25,21 @@ Jacques # interdisciplinarity
 We want to create an easy workflow for non professionals, to deploy and collect data: 
 [Dronedeploy concept](https://www.youtube.com/watch?v=aYIgTmcmRZE) is perfect, but in practice it crashes bad.
 
-## == HARDWARE ==
-### == Stages of development ==
-* It floats, it's waterproof
-* It moves! Radio-Controlled boat
-V1
-* High battery autonomy
-* It sees (and record on an SD card)! It's got a camera on board
-* it sees IN REAL TIME (see what I see underwater from the shore / from the deployment boat)
-* It can be programmed! Ardupilot-controlled boat
--
-* It can collect environmental datas (temperature, light, acidity, turbidity, salinity)
-* it can collect other species
--
-* Depth dependent environmental datas (temperature, light, acidity, turbidity, salinity)
+## HARDWARE
+### Stages of development
+**Functionnal**:
+
+1. It floats, it's waterproof
+2. It moves! Radio-Controlled boat
+3. It has a high battery autonomy
+4. It sees (and record on an SD card)! It's got a camera on board
+5. it sees IN REAL TIME (see what I see underwater from the shore / from the deployment boat)
+6. It can be programmed! Ardupilot-controlled boat
+
+Monitoring:
+1. It can collect environmental data (temperature, light, acidity, turbidity, salinity)
+2. It can collect depth-dependent environmental data (temperature, light, acidity, turbidity, salinity)
+3. It can collect samples
 
 ### == Priorities ==
 #Repeatability (come back to the same location)
