@@ -2,6 +2,10 @@ Welcome to the Coral Reef Mapping Drone wiki!
 
 This page hosts the project pitch, and directs you to all the project documentation.
 
-## Sensor research
-Here is the documentation for the sensor search:
-[https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Environmental-sensors](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Environmental-sensors)
+## Components research
+Here is the documentation for the components research:
+[Components research](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-reseach---CoralBot)
+
+## Meetings archives
+Here is the archive of all meetings:
+25.03.2020 - Setting a roadmap: discussion on goals, hardware & software minimal and ideal requirements
