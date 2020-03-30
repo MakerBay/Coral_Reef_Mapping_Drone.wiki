@@ -28,7 +28,8 @@ We could have chosen a fully integrated BMS fulfilling both functions. Though pr
 
 **Needs**: temperature , pH, salinity, oxygen, luminosity, sonar
 
-Once again, it is not necessarily relevant to choose an integrated solution. Indeed, the price is quite high (up to 5,000 USD), with however a great maker & user friendly product. We thus opted for separate sensors, allowing us for more flexibility, and a lower cost.
+Fully integrated solutions are available on the market. They are user-friendly and render high quality & quantity data. However, the price is quite high, up to 5,000 USD ([Source](https://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=2ahUKEwixv9fv28HoAhVAyosBHb7zAMQQFjAAegQIBBAB&url=http%3A%2F%2Fspar.tamu.edu%2FTransparency%2FGetFile%3Fid%3D3596%26dir%3DPoDocs&usg=AOvVaw36vpHnnODvGaizbgNh51LZ)). We thus opted for separate sensors, allowing us for more flexibility, and a lower cost.
+
 ### Components
 **Temperature**: the sensor needs to be waterproof if we want precise and accurate results. Otherwise, an in-drone sensor could’ve been chosen, taking away the waterproofness constraint, however it can only measure an averaged temperature (thus less precise), and can be fooled by internal heat dissipation (thus less accurate).
 -	Stainless steel waterproof temperature probe 5V, [1$ on Alibaba](https://www.alibaba.com/product-detail/DS18B20-digital-temperature-sensor-probe-water_62455632050.html)
