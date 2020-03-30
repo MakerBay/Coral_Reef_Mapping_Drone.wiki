@@ -3,6 +3,81 @@
 * [20200318](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200318-diy-droners-1)
 * [20200325](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200325-diy-droners--2)
 
+# 20200304 DIY Droners Knowledge Transfer Session with Ken Chew
+
+People
+Ken Chew
+Michael 	
+Sidhant
+
+Agenda 
+Electrical Assembly 
+General overview of current build of electrical assembly
+Binding X8R receiver and Taranis x-lite radio 
+Unbinding & Transmitter setup
+Lipo battery charging, and balancing
+Review Ardupilot settings. Optimal setting for control of drone boat. 
+Flight Modes
+Ardupilot Waypoint Navigation setup & tuning for rover mode
+Testing current build in water bath and or in ocean
+Tuning  (settings on Ardupilot) 
+Ardupilot capabilities and limitation
+Can we output to Pi - how? 
+Camera Advice
+Notes 
+X8r Receiver-at this stage doesn't matter that much BUT in the future Best to use NON EU because the power / range will be limited. 
+Tattu battery is a good brand to buy or aca brand. 
+Just power the x8r first with a small battery in any one of the 8 rows and bind the radio receiver and controller
+Tararins xlite radio may need a firmware update - 
+Each Model can be each be binded to a separate receiver 
+LiPo is dangerous and easily damaged, get a voltage alarm
+https://cdn.getfpv.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/l/i/lipo-meter-screamer.jpg 
+https://www.getfpv.com/1-8s-lipo-battery-voltage-tester-low-voltage-buzzer-alarm.html 
+3.6 per call - lowest, 4.2 V highest
+HUD Setup
+Initial setup -> Optional Hardware -> Battery Monitor -> Analog Voltage & Current -> 3DR Power module then you can see the battery data on HUD
+Can connect directly instead of telemetry for fast
+Can do calibration on battery in initial setup -> battery monitor
+Never let it go below 13 or so. Below 3.2V will damage the battery. Do not keep it at full charge. 
+While on charging, we try not to leave without supervision
+DO NOT STAB WITH SCREWDRIVER - will catch fire
+Flight mode current PWM is the channel which needs to be set on transmismitter. Current PWM variable can be set as a parameter. 
+On controller, go to Trottle scrren, scroll down to current PWM number, select and bind to 3 position switch (ideally). 
+Auto - when you start running auto-mission plan 
+Flight mode - set by PWM value 
+Loiter - same GPS location
+Hold - stop everything - hold is good
+Disable switch -> Variable in parameter (SAFETY_ENABLE)
+
+MAV-Link Firmware on the Pi - can read sensor data
+
+Go-Pro physical trigger, but quite hard and not happy. 
+GPS Data -> Tagging into the photos -> Pixhawk is triggering
+
+Initial Setup -> Optional Hardware -> Motor Test Should be C & D
+
+Make a tank w tracks - > used that go to the roof waypoint right in front of me. 
+Parameters in basic tuning within configuration - one upfront sonar possible
+Tank vs Ocean
+
+Mount the telemetry the and the GPS up to a metre apart from each other
+Think about duo GPS so you have a back up GPS
+
+Do maintenance on the thrusters every time after ocean run- run in freshwater and then grease components in vaseline every few times after ocean / salt water testing. 
+
+Rebuild the tank- or buy a new RC control tank for land testing
+
+Actions:
+Get LiPo Voltage Alarm : https://www.google.com/search?q=Get+LiPo+Voltage+Alarm&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj-7dSb3YDoAhVGVN4KHQrrD10Q_AUoAXoECAwQAw&biw=1536&bih=722
+Buy or rebuild the testing RC Tank: https://www.google.com/search?q=remote+control+toy++tank&tbm=isch&ved=2ahUKEwjl8_Wv3YDoAhVGa5QKHYv5AK0Q2-cCegQIABAA&oq=remote+control+toy++tank&gs_l=img.3..0j0i8i30j0i24.5239.5874..6102...0.0..0.121.423.3j2......0....1..gws-wiz-img.......0i67j0i7i30j0i8i7i30.gVK4UAESetQ&ei=0JJfXuXLPMbW0QSL84PoCg&bih=722&biw=1536
+
+
+
+Link to Google drive for photos and videos
+https://drive.google.com/drive/u/0/folders/1An99r47O7Xg0rDhmxKo2N9BQBH2ernSN
+
+
+
 # 20200318 DIY Droners #1 
 
 Time: 20200318
