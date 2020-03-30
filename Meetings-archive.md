@@ -3,14 +3,14 @@ Time: 7 pm |
 Date: 23.3.2020
 Place: Makerbay Tsuen Wan and Google Hangout
 People:
-Michael O’Brien #Industrial Design
-Adel AKLOUL #cyber security
-Cesar # maker #a million other things
-Felix # maker 
-Davide # robotics
-Mathew cua # hard core droner 
-Ming THS # teaching
-Jacques # interdisciplinarity
+* Michael O’Brien #Industrial Design
+* Adel AKLOUL #cyber security
+* Cesar # maker #a million other things
+* Felix # maker 
+* Davide # robotics
+* Mathew cua # hard core droner 
+* Ming THS # teaching
+* Jacques # interdisciplinarity
 
 ## RoadMap
 
