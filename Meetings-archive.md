@@ -45,19 +45,14 @@ We want to create an easy workflow for non professionals, to deploy and collect 
 2. It can collect depth-dependent environmental data (temperature , pH, salinity, oxygen, luminosity, sonar, turbidity)
 3. It can collect samples
 
-### Priorities
-#Repeatability (it can come back to the same location)
+### Priority
+Repeatability (it can come back to the same location)
 
 
-## == SOFTWARE ==
+## SOFTWARE
 
-### == Stages of development ==
-**AI for coral health monitoring - AI development **
-- Get a lot of pictures of coral snorkelling
-- Build a database
-- Label the pictures for the AI to be trained
-- Train the AI
-Goals:
+### Coral monitoring AI development
+**Goals**:
 1. Recognise a feature VS No feature
 2. Classify rock, sand, coral, fish, ghost net, seaweed
 3. Identify the coral family (from shape & colour)
@@ -66,26 +61,23 @@ Goals:
 5. Evaluate the coral health (from colour)
 6. Statistics of coral coverage, growth, health, biodiversity
 
-#2D Map
-Photogrammetry, 2D photo into map tiles
+**Development steps**
+- Get a lot of pictures of coral snorkeling
+- Build a database
+- Label the pictures for the AI to be trained
+- Train the AI
 
-
+### Software functions
+**2D Mapping**: Photogrammetry, 2D photo into map tiles
 * Create a map of Coral Reefs
-* Identify coral
+* Identify corals
 * Evaluate the health of the reefs
 * Discover new reefs
 * Monitor and patrol to protect Reefs
 
-
-#3D Map
-Photogrammetry, 2D photo into point cloud
-Point cloud into 3D model
-
-
+**3D Map**: photogrammetry, 2D photo into point cloud, and point cloud into 3D model
 
 
 ### == Integration ===
-
-
 
 Multiple agents "Swarm"  collaborating
