@@ -1,6 +1,7 @@
 # 20200325 DIY Droners  #2 
 
-Video archive on Youtube: [https://youtu.be/q78I1be_ZmQ](https://youtu.be/q78I1be_ZmQ)
+## Background
+**Video archive** on Youtube: [https://youtu.be/q78I1be_ZmQ](https://youtu.be/q78I1be_ZmQ)
 
 **Date**: 23.3.2020 | **Time**: 7 pm | **Place**: Makerbay Tsuen Wan and Google Hangout
 
@@ -77,7 +78,4 @@ Repeatability (it can come back to the same location)
 
 **3D Map**: photogrammetry, 2D photo into point cloud, and point cloud into 3D model
 
-
-### == Integration ===
-
-Multiple agents "Swarm"  collaborating
+**Integration **: multiple agents "Swarm"  collaborating
