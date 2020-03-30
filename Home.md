@@ -8,7 +8,7 @@ This section will present the team & each one's contribution
 
 ## Components research
 Here is the documentation for the components research:
-[Components research](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-reseach---CoralBot)
+[Components research](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-reseach)
 
 ## Meetings archives
 Here is the archive of all meetings:
