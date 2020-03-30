@@ -33,7 +33,7 @@ We want to create an easy workflow for non professionals, to deploy and collect 
 
 1. It floats, it's waterproof
 2. It moves! Radio-Controlled boat
-3. It has a high battery autonomy
+3. It has a high battery autonomy (> 90 min)
 4. It can be programmed! Ardupilot-controlled boat
 
 **Imaging**
@@ -45,7 +45,7 @@ We want to create an easy workflow for non professionals, to deploy and collect 
 2. It can collect depth-dependent environmental data (temperature , pH, salinity, oxygen, luminosity, sonar, turbidity)
 3. It can collect samples
 
-### == Priorities ==
+### Priorities
 #Repeatability (it can come back to the same location)
 
 
