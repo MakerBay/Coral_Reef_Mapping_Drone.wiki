@@ -1,3 +1,8 @@
+# Introduction
+This page presents the method and outcomes of the search for relevant components, in the prospect of future developments. We have been investigating:
+* **Battery Management System (BMS)**: battery charge & discharge + status display
+* **Environmental sensors**: temperature , pH, salinity, oxygen, luminosity, sonar
+
 ## Battery management system (BMS)
 ### Constraints
 **Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
