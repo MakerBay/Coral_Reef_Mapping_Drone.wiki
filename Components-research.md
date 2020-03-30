@@ -1,7 +1,7 @@
 # Introduction
 This page presents the method and outcomes of the search for relevant components, in the prospect of future developments. We have been investigating:
-* **[Battery Management System (BMS)](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-reseach#battery-management-system-bms)**: battery charge & discharge + status display
-* **[Environmental sensors](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-reseach#environmental-sensors)**: temperature , pH, salinity, oxygen, luminosity, sonar
+* **[Battery Management System (BMS)](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-research#battery-management-system-bms)**: battery charge & discharge + status display
+* **[Environmental sensors](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-research#environmental-sensors)**: temperature , pH, salinity, oxygen, luminosity, sonar
 
 ## Battery management system (BMS)
 ### Constraints
