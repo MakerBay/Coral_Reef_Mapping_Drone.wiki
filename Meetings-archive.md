@@ -1,6 +1,5 @@
 # 20200325 DIY Droners  #2 
-Time: 7 pm |
-Date: 23.3.2020
+|Time: 7 pm | Date: 23.3.2020 |
 Place: Makerbay Tsuen Wan and Google Hangout
 People:
 * Michael O’Brien #Industrial Design
