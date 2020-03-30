@@ -1,4 +1,4 @@
-# List of Meetings 
+# List of Meetings. 
 
 * [20200318](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200318-diy-droners-1)
 * [20200325](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200325-diy-droners--2)
@@ -17,6 +17,8 @@ Kwok Wah #Facebook #Coding #Marketing #Solution Engineer #advertising #Hobbyist
 Adel AKLOUL #security
 Philippe COUTURE #Architect #Filmmaker #ECOSquared.org
 Table of contents
+
+
 
 Discussion
 Why not making it another platform
