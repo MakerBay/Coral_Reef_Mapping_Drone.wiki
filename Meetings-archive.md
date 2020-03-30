@@ -2,9 +2,9 @@
 
 Video archive on Youtube: [https://youtu.be/q78I1be_ZmQ](https://youtu.be/q78I1be_ZmQ)
 
-Date: 23.3.2020 | Time: 7 pm | Place: Makerbay Tsuen Wan and Google Hangout
+**Date**: 23.3.2020 | **Time**: 7 pm | **Place**: Makerbay Tsuen Wan and Google Hangout
 
-People:
+**People**:
 * Michael O’Brien #Industrial Design
 * Adel AKLOUL #cyber security
 * Cesar # maker #a million other things
