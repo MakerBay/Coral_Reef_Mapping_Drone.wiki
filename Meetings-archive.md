@@ -29,18 +29,18 @@ We want to create an easy workflow for non professionals, to deploy and collect 
 
 ## HARDWARE
 ### Stages of development
-**Functionnal**:
+**Functionnal**
 
 1. It floats, it's waterproof
 2. It moves! Radio-Controlled boat
 3. It has a high battery autonomy
 4. It can be programmed! Ardupilot-controlled boat
 
-**Imaging*
+**Imaging**
 1. It sees (and record on an SD card)! It's got a camera on board
 2. it sees IN REAL TIME (see what I see underwater from the shore / from the deployment boat)
 
-**Monitoring**:
+**Monitoring**
 1. It can collect environmental data (temperature , pH, salinity, oxygen, luminosity, sonar, turbidity)
 2. It can collect depth-dependent environmental data (temperature , pH, salinity, oxygen, luminosity, sonar, turbidity)
 3. It can collect samples
