@@ -16,8 +16,8 @@ This page presents the method and outcomes of the search for relevant components
 We could have chosen a fully integrated BMS fulfilling both functions. Though practical and maker & user-friendly, they are under backlash for their poor reliability, short lifetime, and high price. We will thus use two separate components, working together for a hassle-free drone battery.
 ### Components
 **BMS**: Need for a system of battery charge & discharge management, to ensure long lifetime. It needs to be adapted to the number of battery cells (4S), as well as to the charging voltage (16.8V), and the current (10A). Finding the precise model is the biggest struggle.
--	BMS 10 cells, Min order : 1, [10$ on Alibaba](https://www.alibaba.com/product-detail/factory-price-high-quality-smart-battery_60490446664.html?)
--	BMS 4 cells, Min order : 5, [8.50$ on Alibaba](https://www.alibaba.com/product-detail/Smart-4S-10A-15A-25A-35A_60804468976.html). Looks like good quality, would recommend.
+-	BMS 10 cells, [10$ on Alibaba](https://www.alibaba.com/product-detail/factory-price-high-quality-smart-battery_60490446664.html?)(Min. order 1)
+-	BMS 4 cells, [8.50$ on Alibaba](https://www.alibaba.com/product-detail/Smart-4S-10A-15A-25A-35A_60804468976.html) (Min. order 5). Looks like good quality, would recommend.
 
 **Display**: need to display the battery status & charge, and same reqs as for the BMS : has to be adapted to battery type, voltage & current.
 -	LCD screen pre-programmed for various modes. [3$ on Alibaba](https://www.alibaba.com/product-detail/JS-C33-10-100V-Universal-LCD_62009929021.html)
