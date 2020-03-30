@@ -1,5 +1,7 @@
 # 20200325 DIY Droners  #2 
 
+Video archive on Youtube: [https://youtu.be/q78I1be_ZmQ](https://youtu.be/q78I1be_ZmQ)
+
 Date: 23.3.2020 | Time: 7 pm | Place: Makerbay Tsuen Wan and Google Hangout
 
 People:
