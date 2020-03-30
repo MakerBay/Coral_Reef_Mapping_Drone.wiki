@@ -7,7 +7,7 @@ This page presents the method and outcomes of the search for relevant components
 ### Constraints
 **Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
 
-**Needs**
+**Needs**:
  
 •	charge & discharge management system (BMS)
 
