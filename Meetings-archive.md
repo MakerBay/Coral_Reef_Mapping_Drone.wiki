@@ -8,13 +8,14 @@
 # 20200304 DIY Droners Knowledge Transfer Session with Ken Chew [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.2pnnptv35xfg)
 
 ## Background
+**Date**: 04.3.2020 | **Time**: 7 pm | **Place**: Makerbay Tsuen Wan
 **People**
 * Ken Chew
 * Michael 	
 * Sidhant
-**Date**
 
-Agenda 
+
+## Agenda 
 Electrical Assembly 
 General overview of current build of electrical assembly
 Binding X8R receiver and Taranis x-lite radio 
@@ -28,7 +29,8 @@ Tuning  (settings on Ardupilot)
 Ardupilot capabilities and limitation
 Can we output to Pi - how? 
 Camera Advice
-Notes 
+
+## Notes 
 X8r Receiver-at this stage doesn't matter that much BUT in the future Best to use NON EU because the power / range will be limited. 
 Tattu battery is a good brand to buy or aca brand. 
 Just power the x8r first with a small battery in any one of the 8 rows and bind the radio receiver and controller
@@ -71,13 +73,13 @@ Do maintenance on the thrusters every time after ocean run- run in freshwater an
 
 Rebuild the tank- or buy a new RC control tank for land testing
 
-Actions:
+## Actions:
 Get LiPo Voltage Alarm : https://www.google.com/search?q=Get+LiPo+Voltage+Alarm&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj-7dSb3YDoAhVGVN4KHQrrD10Q_AUoAXoECAwQAw&biw=1536&bih=722
 Buy or rebuild the testing RC Tank: https://www.google.com/search?q=remote+control+toy++tank&tbm=isch&ved=2ahUKEwjl8_Wv3YDoAhVGa5QKHYv5AK0Q2-cCegQIABAA&oq=remote+control+toy++tank&gs_l=img.3..0j0i8i30j0i24.5239.5874..6102...0.0..0.121.423.3j2......0....1..gws-wiz-img.......0i67j0i7i30j0i8i7i30.gVK4UAESetQ&ei=0JJfXuXLPMbW0QSL84PoCg&bih=722&biw=1536
 
 
 
-Link to Google drive for photos and videos
+**Link to Google drive for photos and videos**
 https://drive.google.com/drive/u/0/folders/1An99r47O7Xg0rDhmxKo2N9BQBH2ernSN
 
 
