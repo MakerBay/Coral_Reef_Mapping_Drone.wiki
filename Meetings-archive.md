@@ -5,7 +5,7 @@
 * [2020.03.25 | DIY Droners #2](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200325-diy-droners--2-gdocs-link)
 
 
-# 20200304 DIY Droners Knowledge Transfer Session with Ken Chew [GDocs link]
+# 20200304 DIY Droners Knowledge Transfer Session with Ken Chew [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.2pnnptv35xfg)
 
 People
 Ken Chew
