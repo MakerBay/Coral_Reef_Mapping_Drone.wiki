@@ -7,10 +7,12 @@
 
 # 20200304 DIY Droners Knowledge Transfer Session with Ken Chew [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.2pnnptv35xfg)
 
-### People
-Ken Chew
-Michael 	
-Sidhant
+## Background
+**People**
+* Ken Chew
+* Michael 	
+* Sidhant
+**Date**
 
 Agenda 
 Electrical Assembly 
