@@ -1,11 +1,11 @@
-# List of Meetings. 
+# List of Meetings [[GDocs List of Meetings]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.goy1aprwyg2o)
 
 * [20200304](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200304-diy-droners-knowledge-transfer-session-with-ken-chew)
 * [20200318](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200318-diy-droners-1)
 * [20200325](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200325-diy-droners--2)
 
 
-# 20200304 DIY Droners Knowledge Transfer Session with Ken Chew
+# 20200304 DIY Droners Knowledge Transfer Session with Ken Chew [GDocs link]
 
 People
 Ken Chew
@@ -80,7 +80,7 @@ https://drive.google.com/drive/u/0/folders/1An99r47O7Xg0rDhmxKo2N9BQBH2ernSN
 
 
 
-# 20200318 DIY Droners #1 
+# 20200318 DIY Droners #1 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.n2xptq53eep2)
 
 Time: 20200318
 Place: Makerbay Tsuen Wan and Google Hangout
