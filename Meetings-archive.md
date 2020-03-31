@@ -187,7 +187,7 @@ https://docs.google.com/presentation/d/1j4I_Rg5wkQaXkAAQc53EmIh80ZOjIIcQ9Yx8rvPS
 
 
 
-# 20200325 DIY Droners  #2 
+# 20200325 DIY Droners  #2 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.f48yf21kv8u8)
 
 ## Background
 **Video archive** on Youtube: [https://youtu.be/q78I1be_ZmQ](https://youtu.be/q78I1be_ZmQ)
