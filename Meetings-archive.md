@@ -3,7 +3,7 @@
 * [2020.03.04. | DIY Droners Knowledge Transfer Session with Ken Chew](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200304-diy-droners-knowledge-transfer-session-with-ken-chew-gdocs-link)
 * [2020.03.18 | DIY Droners #1](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200318-diy-droners-1-gdocs-link)
 * [2020.03.25 | DIY Droners #2](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200325-diy-droners--2-gdocs-link)
-
+* [2020.04.01 | DIY Droners #3](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200401-diy-droners--3-gdocs-link)
 
 # 20200304 DIY Droners Knowledge Transfer Session with Ken Chew [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.2pnnptv35xfg)
 
@@ -272,3 +272,6 @@ Repeatability (it can come back to the same location)
 **3D Map**: photogrammetry, 2D photo into point cloud, and point cloud into 3D model
 
 **Integration **: multiple agents "Swarm"  collaborating
+
+# 20200401 DIY Droners  #3 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.tuq5ri80a7c)
+Please join us for this meeting!
