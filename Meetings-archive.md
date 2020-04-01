@@ -1,14 +1,14 @@
 # List of Meetings [[GDocs List of Meetings]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.goy1aprwyg2o)
 
-* [2020.04.01 | DIY Droners #3](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200401-diy-droners--3-gdocs-link)
-* [2020.03.25 | DIY Droners #2](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200325-diy-droners--2-gdocs-link)
-* [2020.03.18 | DIY Droners #1](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200318-diy-droners-1-gdocs-link)
+* [2020.04.01 | DIY Droners #3](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#2020.04.01-diy-droners--3-gdocs-link)
+* [2020.03.25 | DIY Droners #2](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#2020.03.25-diy-droners--2-gdocs-link)
+* [2020.03.18 | DIY Droners #1](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#2020.03.18-diy-droners-1-gdocs-link)
 * [2020.03.04. | DIY Droners Knowledge Transfer Session with Ken Chew](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200304-diy-droners-knowledge-transfer-session-with-ken-chew-gdocs-link)
 
-# 20200401 DIY Droners  #3 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.tuq5ri80a7c)
+# 2020.04.01 DIY Droners  #3 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.tuq5ri80a7c)
 Please join us for this meeting!
 
-# 20200325 DIY Droners  #2 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.f48yf21kv8u8)
+# 2020.03.25 DIY Droners  #2 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.f48yf21kv8u8)
 
 ## Background
 **Video archive** on Youtube: [https://youtu.be/q78I1be_ZmQ](https://youtu.be/q78I1be_ZmQ)
@@ -90,7 +90,7 @@ Repeatability (it can come back to the same location)
 
 **Integration**: multiple agents "Swarm"  collaborating
 
-# 20200318 DIY Droners #1 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.n2xptq53eep2)
+# 2020.03.18 DIY Droners #1 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.n2xptq53eep2)
 
 Time: 20200318
 Place: Makerbay Tsuen Wan and Google Hangout
@@ -193,7 +193,7 @@ DIY Droners #1 Meet up slide show
 https://docs.google.com/presentation/d/1j4I_Rg5wkQaXkAAQc53EmIh80ZOjIIcQ9Yx8rvPSJEM/edit#slide=id.g818da5978f_0_101
 
 
-# 20200304 DIY Droners Knowledge Transfer Session with Ken Chew [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.2pnnptv35xfg)
+# 2020.03.04 DIY Droners Knowledge Transfer Session with Ken Chew [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.2pnnptv35xfg)
 
 ## Background
 **Date**: 04.3.2020 | **Time**: 7 pm | **Place**: Makerbay Tsuen Wan
