@@ -6,8 +6,8 @@ This page hosts the project pitch, and directs you to all the project documentat
 [Work in progress]
 This section will present the team & each one's contribution
 
-## Roadmap statement
-- **Goal**: we map coral reefs + collect metadata
+## Goals
+- **Drone functions**: We map coral reefs and collect metadata
 - **Subject**: we focus on shallow water coral reef <10m depth
 - **Price**: we want to make it affordable enough <1500 USD
 - **Usability**: deployable from the beach with an autonomy >90 minutes
