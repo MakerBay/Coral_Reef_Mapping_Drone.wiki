@@ -2,11 +2,12 @@ Welcome to the Coral Reef Mapping Drone wiki!
 
 This page hosts the project pitch, and directs you to all the project documentation.
 
-## Team
+# Project pitch
+### Team
 [Work in progress]
 This section will present the team & each one's contribution
 
-## Goals
+### Goals
 - **Features**: We map coral reefs and collect metadata
 - **Subject**: we focus on shallow water coral reef <10m depth
 - **Price**: we want to make it affordable enough <1500 USD
