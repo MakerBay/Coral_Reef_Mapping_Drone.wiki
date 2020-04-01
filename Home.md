@@ -6,6 +6,13 @@ This page hosts the project pitch, and directs you to all the project documentat
 [Work in progress]
 This section will present the team & each one's contribution
 
+## Roadmap statement
+- **Goal**: we map coral reefs + collect metadata
+- **Subject**: we focus on shallow water coral reef <10m depth
+- **Price**: we want to make it affordable enough <1500 USD
+- **Usability**: deployable from the beach with an autonomy >90 minutes
+- **Target users**: ocean scientist, citizen scientist, coastal community, Marine protected area manager
+
 ## Components research
 Here is the documentation for the components research:
 [Components research](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-research)
