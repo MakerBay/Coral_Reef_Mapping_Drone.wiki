@@ -271,7 +271,7 @@ Repeatability (it can come back to the same location)
 
 **3D Map**: photogrammetry, 2D photo into point cloud, and point cloud into 3D model
 
-**Integration **: multiple agents "Swarm"  collaborating
+**Integration**: multiple agents "Swarm"  collaborating
 
 # 20200401 DIY Droners  #3 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.tuq5ri80a7c)
 Please join us for this meeting!
