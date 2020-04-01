@@ -14,6 +14,7 @@ This section will present the team & each one's contribution
 - **Usability**: deployable from the beach with an autonomy >90 minutes
 - **Target users**: ocean scientist, citizen scientist, coastal community, Marine protected area manager
 
+# Past & ongoing development
 ## Components research
 Here is the documentation for the components research:
 [Components research](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-research)
