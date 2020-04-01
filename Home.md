@@ -12,6 +12,6 @@ Here is the documentation for the components research:
 
 ## Meetings archives
 Here is the archive of all meetings:
-### [25.3.2020](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200325-diy-droners--2)
+### [25.3.2020 DIY Droners #2](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Meetings-archive#20200325-diy-droners--2)
 Setting a roadmap: discussion on goals, hardware & software minimal and ideal requirements
 
