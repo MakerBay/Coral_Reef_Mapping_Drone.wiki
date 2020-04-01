@@ -92,18 +92,18 @@ Repeatability (it can come back to the same location)
 
 # 2020.03.18 DIY Droners #1 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.n2xptq53eep2)
 
-Time: 20200318
-Place: Makerbay Tsuen Wan and Google Hangout
-People:
-Michael O’Brien #Industrial Design
-Sidhant #AI #Robotics
-Anders #Design
-Brad O’Dell #Art #Fish #Tank #Education
-Abbas #Mechanical #Engineering
-Kwok Wah #Facebook #Coding #Marketing #Solution Engineer #advertising #Hobbyist
-Adel AKLOUL #security
-Philippe COUTURE #Architect #Filmmaker #ECOSquared.org
-Table of contents
+**Time**: 20200318 | **Place**: Makerbay Tsuen Wan and Google Hangout
+**People**:
+* Michael O’Brien #Industrial Design
+* Sidhant #AI #Robotics
+* Anders #Design
+* Brad O’Dell #Art #Fish #Tank #Education
+* Abbas #Mechanical #Engineering
+* Kwok Wah #Facebook #Coding #Marketing #Solution Engineer #advertising #Hobbyist
+* Adel AKLOUL #security
+* Philippe COUTURE #Architect #Filmmaker #ECOSquared.org
+
+### Table of contents
 
 
 
