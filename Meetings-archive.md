@@ -8,6 +8,11 @@
 # 20200401 DIY Droners  #3 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.tuq5ri80a7c)
 Please join us for this meeting!
 
+# 20200325 DIY Droners  #2 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.f48yf21kv8u8)
+
+## Background
+**Video archive** on Youtube: [https://youtu.be/q78I1be_ZmQ](https://youtu.be/q78I1be_ZmQ)
+
 **Date**: 23.3.2020 | **Time**: 7 pm | **Place**: Makerbay Tsuen Wan and Google Hangout
 
 **People**:
@@ -186,16 +191,6 @@ https://github.com/MakerBay/Coral_Reef_Mapping_Drone
 
 DIY Droners #1 Meet up slide show 
 https://docs.google.com/presentation/d/1j4I_Rg5wkQaXkAAQc53EmIh80ZOjIIcQ9Yx8rvPSJEM/edit#slide=id.g818da5978f_0_101
-
-
-
-
-
-
-# 20200325 DIY Droners  #2 [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.f48yf21kv8u8)
-
-## Background
-**Video archive** on Youtube: [https://youtu.be/q78I1be_ZmQ](https://youtu.be/q78I1be_ZmQ)
 
 
 # 20200304 DIY Droners Knowledge Transfer Session with Ken Chew [[GDocs link]](https://docs.google.com/document/d/10Yn-TYYMSyzleU77pmmb8CDLTdYTeF47WwrNA5a_BZk/edit#heading=h.2pnnptv35xfg)
