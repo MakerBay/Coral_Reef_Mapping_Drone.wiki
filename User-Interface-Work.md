@@ -1,14 +1,14 @@
 
-Software : ArduPilot
-Objective : Adjust UI for Rover 
+# Software : ArduPilot
+## Objective : Adjust UI for Rover 
 
-Functionality Breakdown
+**# Functionality Breakdown**
 
-NAV BAR
-	⁃	Status
-	⁃	Mode
-	⁃	Serial Link Mav ID
-	⁃	CONNECT 
+**NAV BAR**
+* 	⁃	Status
+* 	⁃	Mode
+* 	⁃	Serial Link Mav ID
+* 	⁃	CONNECT 
 
 **FLIGHT DATA to Covert to ROVER DATA**
 https://ardupilot.org/planner/docs/mission-planner-ground-control-station.html
@@ -71,52 +71,52 @@ https://ardupilot.org/planner/docs/mission-planner-ground-control-station.html
 	⁃	GPS reported direction of travel (visual)
 
 
-FLIGHT PLAN -> ROVER PLAN
-	⁃	Unmanned Systems
-	⁃	Mission Plan
-	⁃	Edit Waypoints
-	⁃	Onboard Waypoints
-	⁃	Map
+**FLIGHT PLAN -> ROVER PLAN**
+*       ⁃	Unmanned Systems
+* 	⁃	Mission Plan
+* 	⁃	Edit Waypoints
+* 	⁃	Onboard Waypoints
+* 	⁃	Map
 
-INITIAL SET UP
-	⁃	Firmware Install
-	⁃	3DR Radio
+**INITIAL SET UP**
+* 	⁃	Firmware Install
+* 	⁃	3DR Radio
 
-CONFIG/TUNING
-	⁃	Settings
-	⁃	Telemetry Rates
+**CONFIG/TUNING**
+* 	⁃	Settings
+* 	⁃	Telemetry Rates
 
-GRAPHS
-	⁃	Download Log
-	⁃	Open Log
-	⁃	Enable Log Playback
-	⁃	Graph controls
-	⁃	Log to Google Earth File
+**GRAPHS**
+* 	⁃	Download Log
+* 	⁃	Open Log
+* 	⁃	Enable Log Playback
+* 	⁃	Graph controls
+* 	⁃	Log to Google Earth File
 
 
-APIs to Explore for Ocean data to include to ArduPilot Rover
+# **APIs to Explore for Ocean data to include to ArduPilot Rover**
 
-Sofar Weather API (not free)
+**Sofar Weather API** (not free)
 https://www.sofarocean.com/products/weather-api
 
 Data Points
-	⁃	Significant Wave Height
-	⁃	Wave Peak Direction
-	⁃	Wave Mean Directional Spread
-	⁃	Wave Peak Period
-	⁃	Wave Peak Directional Spread
-	⁃	Latitude and Longitude for Drift Calculations
-	⁃	Wave Mean Period
-	⁃	Wave Mean Direction    
+* 	⁃	Significant Wave Height
+* 	⁃	Wave Peak Direction
+* 	⁃	Wave Mean Directional Spread
+* 	⁃	Wave Peak Period
+* 	⁃	Wave Peak Directional Spread
+* 	⁃	Latitude and Longitude for Drift Calculations
+* 	⁃	Wave Mean Period
+* 	⁃	Wave Mean Direction    
 
-Saildrone
+**Saildrone**
 https://www.saildrone.com/missions
 A fully managed ocean data service to keep you in control—powered by Saildrone.
 
 Sensors:
-	⁃	Ocean metadata
-	⁃	Fish Biomass * (echosounder)
-	⁃	carbon
-	⁃	Oil Detection
-	⁃	Animal tracking * acoustic tag receiver, hydrophone
-	⁃	Data Relay
+* 	⁃	Ocean metadata
+* 	⁃	Fish Biomass * (echosounder)
+* 	⁃	carbon
+* 	⁃	Oil Detection
+* 	⁃	Animal tracking * acoustic tag receiver, hydrophone
+* 	⁃	Data Relay
