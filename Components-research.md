@@ -3,6 +3,10 @@ This page presents the method and outcomes of the search for relevant components
 * **[Battery Management System (BMS)](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-research#battery-management-system-bms)**: battery charge & discharge + status display
 * **[Environmental sensors](https://github.com/MakerBay/Coral_Reef_Mapping_Drone/wiki/Components-research#environmental-sensors)**: temperature , pH, salinity, oxygen, luminosity, sonar
 
+## Future research
+* Add a lamp, allowing for better images
+* Have an adjustable camera depth, for investigating corals in murky waters or get higher-precision pictures
+
 ## Battery management system (BMS)
 ### Constraints
 **Input**: LiPO 10Ah-25C 14.8V 4S 148Wh
