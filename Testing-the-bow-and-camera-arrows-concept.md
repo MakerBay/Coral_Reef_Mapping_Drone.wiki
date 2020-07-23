@@ -29,7 +29,7 @@ Check out the 3'42 Youtube video: [https://youtu.be/W7E8WBd1eGo](https://youtu.b
 # Eventually
 Make it into a large robot that's self-powered and can follow GPS waypoints. 
 
-# Issues to consider and resolve 
+
 # Issues to consider and resolve
 -	Add motors and brain to structure (where and how?) Then test motorized version. 
 -	Needs to consider ‘user friendly’ design issues, i.e launching from a wide beach / bay could be easy and launching from rocky point or a boat could be cumbersome and tricky hence solve for this. We need to consider simple handling issues with 5 metre wide flexible structure. 
